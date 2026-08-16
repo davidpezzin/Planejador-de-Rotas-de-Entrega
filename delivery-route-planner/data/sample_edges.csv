@@ -1,0 +1,7 @@
+origem,destino,custo
+Centro,Universidade,2.5
+Centro,Estacao,4
+Universidade,Aeroporto,12
+Estacao,Aeroporto,6
+Estacao,Porto,3
+Porto,Aeroporto,4
