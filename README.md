@@ -134,7 +134,7 @@ Siga o padrão de código (PEP8) e adicione testes para funcionalidades novas.
 
 ## Licença
 
-MIT (ajuste conforme desejar)
+MIT 
 
 ---
 
